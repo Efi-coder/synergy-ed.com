@@ -688,6 +688,21 @@
     .hero-glow, .cta-glow { max-width: 100vw; }
   }
   html { overflow-x: hidden; }
+
+  /* two-way help block, tighter spacing, 2x2 services */
+  .help-split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+  .help-panel { background: var(--onyx-surface); border: 1px solid var(--onyx-border); border-radius: 14px; padding: 36px; display: flex; flex-direction: column; align-items: flex-start; }
+  .help-panel h3 { font-size: 22px; margin-bottom: 14px; color: var(--white); }
+  .help-panel p { color: var(--silver); margin-bottom: 28px; flex-grow: 1; }
+  section { padding: 76px 6vw; }
+  .services-header { margin-bottom: 44px; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 768px) {
+    .help-split { grid-template-columns: 1fr; }
+    .help-panel { padding: 28px 24px; }
+    section { padding: 56px 5vw; }
+    .services-grid { grid-template-columns: 1fr; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -863,12 +878,22 @@
   </div>
 </section>
 
-<!-- ── BUSINESS DEVELOPMENT ── -->
+<!-- ── TWO WAYS WE HELP ── -->
 <section id="for-companies">
-  <span class="section-label">Business Development</span>
-  <h2>We can be the business development team of your development company</h2>
-  <p class="section-intro">If you run a software, camera and ISP, BSP or turnkey development company, we look for customers on your behalf, make the introductions and help you follow them through.</p>
-  <a class="btn-primary" href="business-development.html" style="display:inline-flex;margin-top:28px;">Business development for your company <span class="arrow">&rarr;</span></a>
+  <span class="section-label">How we can help</span>
+  <h2>Two ways to work with us</h2>
+  <div class="help-split">
+    <div class="help-panel">
+      <h3>You are looking for a partner</h3>
+      <p>You have an embedded or edge project and need a software house, ODM or SOM vendor. Tell us what you are building and we will suggest one that fits and introduce you.</p>
+      <a class="btn-primary" href="mailto:bizdev@synergy-ed.com?subject=Looking%20for%20a%20partner">Find a partner <span class="arrow">&rarr;</span></a>
+    </div>
+    <div class="help-panel">
+      <h3>You are a development company looking for customers</h3>
+      <p>You run a software, camera and ISP, BSP or turnkey development company. We can be your business development team: we look for customers, make the introductions and help you follow them through.</p>
+      <a class="btn-primary" href="business-development.html">Find customers <span class="arrow">&rarr;</span></a>
+    </div>
+  </div>
 </section>
 
 <!-- ── SERVICES ── -->
