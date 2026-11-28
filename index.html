@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Synergy-ED connects OEMs and tech companies with pre-vetted edge computing and embedded design partners: software houses, ODMs and SOM vendors. Vendor-neutral.">
+  <meta name="description" content="Synergy-ED is a business development and consulting company for the Israeli embedded sector. We connect OEMs and tech companies with edge computing and embedded design partners: software houses, ODMs and SOM vendors. Vendor-neutral.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.synergy-ed.com/">
   <meta property="og:title" content="Synergy-ED | Edge Computing & Embedded Design Partners">
-  <meta property="og:description" content="Vendor-neutral matchmaking between OEMs and pre-vetted edge computing and embedded design partners: software houses, ODMs and SOM vendors.">
+  <meta property="og:description" content="Business development and consulting for the Israeli embedded sector. Vendor-neutral introductions between OEMs and edge computing and embedded design partners: software houses, ODMs and SOM vendors.">
   <meta property="og:url" content="https://www.synergy-ed.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Synergy-ED">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Synergy-ED - Accelerating Edge Computing and Embedded Design">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Synergy-ED | Edge Computing & Embedded Design Partners">
-  <meta name="twitter:description" content="Vendor-neutral matchmaking between OEMs and pre-vetted edge computing and embedded design partners.">
+  <meta name="twitter:description" content="Business development and consulting for the Israeli embedded sector. Vendor-neutral introductions between OEMs and edge computing and embedded design partners.">
   <meta name="twitter:image" content="https://www.synergy-ed.com/og-image.png">
   <title>Synergy-ED | Edge Computing & Embedded Design Partners</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Crect width='38' height='38' rx='6' fill='%230a0b0e'/%3E%3Crect x='7' y='7' width='20' height='20' rx='3' fill='%230f3a8a' stroke='%231d6bff' stroke-width='1.2'/%3E%3Cline x1='11' y1='7' x2='11' y2='3' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='16' y1='7' x2='16' y2='3' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='21' y1='7' x2='21' y2='3' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='11' y1='27' x2='11' y2='31' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='16' y1='27' x2='16' y2='31' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='21' y1='27' x2='21' y2='31' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='7' y1='12' x2='3' y2='12' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='7' y1='17' x2='3' y2='17' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='7' y1='22' x2='3' y2='22' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='27' y1='12' x2='31' y2='12' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='27' y1='17' x2='31' y2='17' stroke='%231d6bff' stroke-width='1.2' stroke-linecap='round'/%3E%3Cline x1='27' y1='27' x2='33' y2='33' stroke='%233d83ff' stroke-width='1.4' stroke-linecap='round'/%3E%3Ccircle cx='34' cy='34' r='2.5' fill='%231d6bff'/%3E%3C/svg%3E">
@@ -674,6 +674,20 @@
   }
   .card-link { display: inline-block; margin-top: 16px; color: var(--cobalt-glow); text-decoration: none; font-size: 14px; font-weight: 500; }
   .card-link:hover { color: var(--white); }
+
+  /* mobile menu */
+  .nav-toggle { display: none; background: none; border: 1px solid var(--onyx-border); border-radius: 6px; width: 42px; height: 38px; cursor: pointer; padding: 0; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .nav-toggle span { display: block; width: 18px; height: 2px; background: var(--silver); border-radius: 1px; }
+  @media (max-width: 768px) {
+    .nav-toggle { display: flex; }
+    nav.open .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; top: 72px; left: 0; right: 0; background: #0a0b0e; border-bottom: 1px solid var(--onyx-border); padding: 8px 5vw 20px; }
+    nav.open .nav-links li { border-bottom: 1px solid var(--onyx-border); }
+    nav.open .nav-links a { display: block; padding: 14px 0; font-size: 16px; }
+    nav.open .nav-links li:last-child { border-bottom: 0; padding-top: 16px; }
+    nav.open .nav-links a.nav-cta { display: inline-block; padding: 11px 22px; }
+    .hero-glow, .cta-glow { max-width: 100vw; }
+  }
+  html { overflow-x: hidden; }
 </style>
 <script type="application/ld+json">
 {
@@ -682,7 +696,7 @@
   "name": "Synergy-ED",
   "url": "https://www.synergy-ed.com/",
   "logo": "https://www.synergy-ed.com/og-image.png",
-  "description": "Vendor-neutral matchmaking for edge computing and embedded design. Synergy-ED connects OEMs and high-growth tech companies with pre-vetted software houses, ODMs and SOM vendors, from low-end microcontrollers to high-performance AI edge devices.",
+  "description": "Vendor-neutral matchmaking for edge computing and embedded design. Synergy-ED connects OEMs and high-growth tech companies with software houses, ODMs and SOM vendors, from low-end microcontrollers to high-performance AI edge devices.",
   "email": "bizdev@synergy-ed.com",
   "contactPoint": {
     "@type": "ContactPoint",
@@ -730,13 +744,15 @@
     </svg>
     <span class="logo-text">Synergy<span>-ED</span></span>
   </a>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="site-menu">
     <li><a href="#services">Services</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#process">Process</a></li>
     <li><a href="#cases">Case Studies</a></li>
+    <li><a href="business-development.html">Business Development</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li><a href="mailto:bizdev@synergy-ed.com" class="nav-cta">Discuss Your Architecture</a></li>
+    <li><a href="mailto:bizdev@synergy-ed.com" class="nav-cta">Talk to us</a></li>
   </ul>
 </nav>
 
@@ -748,47 +764,42 @@
   <div class="hero-content">
     <div class="hero-eyebrow">
       <span class="eyebrow-dot"></span>
-      Semiconductor · Edge · AI/ML
+      Business development · Embedded · Edge
     </div>
 
     <h1>
-      Accelerating <span class="accent">Edge Computing</span> and <span class="silver-word">Embedded Design</span>
+      Business development for the <span class="accent">Embedded</span> and <span class="silver-word">Edge</span> sector
     </h1>
 
     <p class="hero-sub">
-      Bridging the gap between technical vision and production reality. We connect OEMs and high-growth tech companies with world-class engineering partners — from low-end microcontrollers to high-performance AI edge devices.
+      We are a business development and consulting company working with the Israeli embedded sector. We introduce OEMs and tech companies to the software houses, ODMs and SOM vendors they need, and we help development companies find customers.
     </p>
 
     <div class="hero-actions">
       <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">
-        Discuss Your Architecture
+        Talk to us
         <span class="arrow">→</span>
       </a>
-      <a href="#services" class="btn-secondary">
-        Explore Services
+      <a href="business-development.html" class="btn-secondary">
+        Business development
       </a>
     </div>
 
     <div class="hero-stats">
       <div>
-        <span class="stat-num">AI/ML</span>
-        <span class="stat-label">Edge Deployment</span>
+        <span class="stat-num">Partners</span>
+        <span class="stat-label">Software houses, ODMs, SOM vendors</span>
       </div>
       <div>
-        <span class="stat-num">SOM</span>
-        <span class="stat-label">Vendor Network</span>
+        <span class="stat-num">Customers</span>
+        <span class="stat-label">For development companies</span>
       </div>
       <div>
-        <span class="stat-num">ODM</span>
-        <span class="stat-label">Turnkey Partners</span>
-      </div>
-      <div>
-        <span class="stat-num">0→MP</span>
-        <span class="stat-label">Concept to Production</span>
+        <span class="stat-num">Israel</span>
+        <span class="stat-label">Embedded and edge focus</span>
       </div>
     </div>
   </div>
-
   <!-- Decorative PCB SVG -->
   <div class="hero-visual">
     <svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -852,12 +863,20 @@
   </div>
 </section>
 
+<!-- ── BUSINESS DEVELOPMENT ── -->
+<section id="for-companies">
+  <span class="section-label">Business Development</span>
+  <h2>We can be the business development team of your development company</h2>
+  <p class="section-intro">If you run a software, camera and ISP, BSP or turnkey development company, we look for customers on your behalf, make the introductions and help you follow them through.</p>
+  <a class="btn-primary" href="business-development.html" style="display:inline-flex;margin-top:28px;">Business development for your company <span class="arrow">&rarr;</span></a>
+</section>
+
 <!-- ── SERVICES ── -->
 <section id="services">
   <div class="services-header">
-    <span class="section-label">Core Competencies</span>
-    <h2>Precision Matchmaking Across the Entire Tech Stack</h2>
-    <p class="section-intro">We don't just facilitate introductions — we understand the architecture. Deep domain expertise ensures every match is precise, vetted, and friction-free.</p>
+    <span class="section-label">For Companies Looking for a Partner</span>
+    <h2>Where we can help you find the right partner</h2>
+    <p class="section-intro">Tell us what you are building. We will suggest a software house, ODM or SOM vendor that fits, and introduce you.</p>
   </div>
 
   <div class="services-grid">
@@ -873,7 +892,7 @@
         </svg>
       </div>
       <h3>AI & Machine Learning</h3>
-      <p>Deploying complex neural networks to the edge. We connect you with software houses specializing in model optimization, transitioning architectures across silicon providers, and maximizing NPU performance.</p>
+      <p>Deploying complex neural networks to the edge. We connect you with software houses that specialize in model optimization, transitioning architectures across silicon providers, and maximizing NPU performance.</p>
       <span class="service-tag tag-ai">Edge AI · NPU · TinyML</span>
       <a class="card-link" href="ai-ml-edge.html">Learn more &rarr;</a>
     </div>
@@ -890,7 +909,7 @@
         </svg>
       </div>
       <h3>Video Pipeline & Vision</h3>
-      <p>End-to-end video pipeline expertise — from sensor bring-up and ISP tuning to driver development and computer vision acceleration. We match you with specialists in MIPI CSI, V4L2, GStreamer pipelines, and platform-specific media frameworks.</p>
+      <p>From sensor bring-up and ISP tuning to driver development and computer vision acceleration. We match you with specialists in MIPI CSI, V4L2, GStreamer pipelines, and platform-specific media frameworks.</p>
       <span class="service-tag tag-vision">ISP · V4L2 · GStreamer · CV</span>
       <a class="card-link" href="video-pipeline-vision.html">Learn more &rarr;</a>
     </div>
@@ -908,7 +927,7 @@
         </svg>
       </div>
       <h3>BSP & Firmware</h3>
-      <p>Foundational software done right. Connecting you to veteran teams for custom Board Support Packages, low-level driver development, and deep OS-level optimization across Linux, Android AOSP, and Windows IoT environments.</p>
+      <p>Connecting you to experienced teams for custom Board Support Packages, low-level driver development, and deep OS-level optimization across Linux, Android AOSP, and Windows IoT environments.</p>
       <span class="service-tag tag-bsp">Linux · Android · Windows IoT · RTOS</span>
       <a class="card-link" href="bsp-firmware.html">Learn more &rarr;</a>
     </div>
@@ -923,29 +942,22 @@
         </svg>
       </div>
       <h3>Full Turnkey Solutions</h3>
-      <p>End-to-end hardware realization. We interface you with top-tier ODMs and System-on-Module (SOM) vendors capable of taking your project from concept to mass production.</p>
+      <p>End-to-end hardware realization. We introduce you to ODMs and System-on-Module (SOM) vendors capable of taking your project from concept to mass production.</p>
       <span class="service-tag tag-turnkey">ODM · SOM · NRE to MP</span>
       <a class="card-link" href="turnkey-odm-som.html">Learn more &rarr;</a>
     </div>
   </div>
 </section>
 
-<!-- ── FOR DEVELOPMENT COMPANIES ── -->
-<section id="for-companies">
-  <span class="section-label">For Development Companies</span>
-  <h2>We Also Work the Other Side of the Table</h2>
-  <p class="section-intro">If you run a development, software, camera and ISP, BSP or full turnkey company, we can act as your business development team and bring the customers to you.</p>
-  <a class="card-link" href="business-development.html">Business development for your company &rarr;</a>
-</section>
 
 <!-- ── ABOUT ── -->
 <section id="about">
   <div class="about-body">
     <span class="section-label">About Us</span>
-    <h2>Engineered by Semiconductor Industry Veterans</h2>
-    <p>The Synergy-ED team is composed of veteran Solution Architects with decades of hands-on experience in the global semiconductor and embedded computing industries. Having worked deeply with leading silicon platforms, we have navigated complex hardware configurations and software bottlenecks firsthand.</p>
-    <p>We don't just facilitate introductions; we understand the architecture. We know exactly where projects stall, what causes integration friction, and the distinct challenges engineering teams face in this segment.</p>
-    <p>This deep domain expertise allows us to rapidly assess your requirements and introduce you to the precise, vetted engineering partners capable of solving your specific hardware and software challenges.</p>
+    <h2>Who we are</h2>
+    <p>Synergy-ED is a business development and consulting company based in Israel. We work with the embedded and edge computing sector in Israel.</p>
+    <p>For companies that need a partner, we listen to the project, then introduce them to a software house, ODM or SOM vendor that fits the silicon and the schedule. For development companies, we work as an outside business development team.</p>
+    <p>We do business development and consulting. We do not do the engineering ourselves. The platforms and technologies we talk about most are below.</p>
     <div class="about-chips">
       <span class="chip">Qualcomm</span>
       <span class="chip">NVIDIA Jetson</span>
@@ -978,7 +990,7 @@
         </div>
         <div>
           <h4>Vendor-Neutral Matchmaking</h4>
-          <p>We have no commercial bias toward any silicon vendor or ODM — our only incentive is the right fit for your specific architecture.</p>
+          <p>We have no commercial bias toward any silicon vendor or ODM, our only incentive is the right fit for your specific architecture.</p>
         </div>
       </div>
       <div class="exp-card">
@@ -991,8 +1003,8 @@
           </svg>
         </div>
         <div>
-          <h4>Pre-Vetted Partner Network</h4>
-          <p>Every software house, ODM, and SOM vendor in our network has been technically evaluated across real production projects.</p>
+          <h4>A Network, Not a Catalog</h4>
+          <p>We introduce partners we think fit the project, and we are open about what we know and what we do not.</p>
         </div>
       </div>
       <div class="exp-card">
@@ -1002,8 +1014,8 @@
           </svg>
         </div>
         <div>
-          <h4>AI/ML Edge Expertise</h4>
-          <p>From model quantization and ONNX export pipelines to NPU-specific kernel tuning — we speak the language of production AI deployment.</p>
+          <h4>Embedded and Edge Focus</h4>
+          <p>Edge AI, vision, BSP and turnkey hardware are the areas we spend our time on.</p>
         </div>
       </div>
       <div class="exp-card">
@@ -1015,8 +1027,8 @@
           </svg>
         </div>
         <div>
-          <h4>Zero-Risk Engagement</h4>
-          <p>Our model is aligned with your success. There is no cost or commitment for your team — we work with our partner network on the commercial side.</p>
+          <h4>No Cost to the Client</h4>
+          <p>Companies that come to us for a partner pay nothing. We work out the commercial side with our partners.</p>
         </div>
       </div>
     </div>
@@ -1027,24 +1039,24 @@
 <section id="process">
   <div class="process-header">
     <span class="section-label">How It Works</span>
-    <h2>From Bottleneck to Build Partner in Three Steps</h2>
+    <h2>How an engagement works</h2>
   </div>
 
   <div class="process-steps">
     <div class="process-step">
       <div class="step-num">01</div>
-      <h3>Challenge Discovery</h3>
-      <p>We listen to understand your technical challenge — whether it's an NPU integration blocker, a stalled BSP bring-up, or a camera pipeline stuck on ISP tuning — and define what the right partner looks like.</p>
+      <h3>Understand the problem</h3>
+      <p>We start with a conversation about your project: an NPU integration, a BSP bring-up, a camera pipeline, or finding customers. Then we agree what the right partner looks like.</p>
     </div>
     <div class="process-step">
       <div class="step-num active">02</div>
-      <h3>Vetted Matchmaking</h3>
-      <p>We leverage our extensive semiconductor network to select the ideal service provider, SW house, or Turnkey ODM. No guesswork — precise matching based on silicon experience and project type.</p>
+      <h3>Pick the right partner</h3>
+      <p>We use our network to find a service provider, software house or ODM that fits the silicon and the project type.</p>
     </div>
     <div class="process-step">
       <div class="step-num">03</div>
-      <h3>Seamless Integration</h3>
-      <p>A warm, tracked introduction is made. We stay involved through the handoff to ensure your time-to-market accelerates with zero integration friction.</p>
+      <h3>Make the introduction</h3>
+      <p>We introduce you directly and stay in touch through the first steps, so nothing gets lost on the way.</p>
     </div>
   </div>
 </section>
@@ -1054,47 +1066,31 @@
   <div class="cases-header">
     <div>
       <span class="section-label">Case Studies</span>
-      <h2>Real Connections. Real Results.</h2>
+      <h2>A recent project</h2>
     </div>
   </div>
 
-  <div class="cases-grid">
+  <div class="cases-grid" style="grid-template-columns: minmax(0, 720px);">
     <div class="case-card">
-      <span class="case-badge">Industrial AI · Vision</span>
-      <h3>Factory Vision Edge</h3>
-      <p class="case-client">Industrial Automation OEM</p>
+      <span class="case-badge">Communications · Drones · NXP Layerscape</span>
+      <h3>Communication solution for drones</h3>
+      <p class="case-client">Client name withheld</p>
       <div class="case-rows">
         <div class="case-row">
-          <span class="case-row-label">Challenge</span>
-          <span class="case-row-value">Real-time defect detection firmware for an NXP-based edge platform — no in-house embedded ML expertise.</span>
+          <span class="case-row-label">Project</span>
+          <span class="case-row-value">A communication solution for drones.</span>
         </div>
         <div class="case-row">
-          <span class="case-row-label">Match</span>
-          <span class="case-row-value">Specialized firmware services team with proven NXP NPU acceleration experience.</span>
+          <span class="case-row-label">Platform</span>
+          <span class="case-row-value">NXP Layerscape as the baseband processor, with a separate host processor.</span>
         </div>
         <div class="case-row">
-          <span class="case-row-label">Result</span>
-          <span class="case-row-value case-result-highlight">Rapid deployment across 5 production sites — recurring revenue loop established via integration support.</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-card">
-      <span class="case-badge">Smart Retail · Qualcomm</span>
-      <h3>Vision AI at Scale</h3>
-      <p class="case-client">Smart Cart Startup, Israel</p>
-      <div class="case-rows">
-        <div class="case-row">
-          <span class="case-row-label">Challenge</span>
-          <span class="case-row-value">Scaling Vision AI on a rugged edge platform — both HW and SW gaps to fill simultaneously.</span>
+          <span class="case-row-label">Work</span>
+          <span class="case-row-value">Hardware and software development, including custom kernel development.</span>
         </div>
         <div class="case-row">
-          <span class="case-row-label">Match</span>
-          <span class="case-row-value">High-performance Qualcomm SOM vendor paired with a specialized computer vision software house.</span>
-        </div>
-        <div class="case-row">
-          <span class="case-row-label">Result</span>
-          <span class="case-row-value case-result-highlight">$150k NRE deal secured — 10k unit production roadmap established across both HW and SW streams.</span>
+          <span class="case-row-label">Scale</span>
+          <span class="case-row-value case-result-highlight">NRE of about $200k.</span>
         </div>
       </div>
     </div>
@@ -1104,12 +1100,12 @@
 <!-- ── CTA ── -->
 <section id="cta">
   <div class="cta-glow"></div>
-  <span class="section-label" style="display:block; text-align:center;">Ready to Accelerate?</span>
-  <h2>Tell Us Your Technical Bottleneck</h2>
-  <p>Whether it's an AI edge deployment, an ISP pipeline, a custom BSP, or a path to mass production — we know who can solve it.</p>
+  <span class="section-label" style="display:block; text-align:center;">Get in touch</span>
+  <h2>Tell us what you are working on</h2>
+  <p>Looking for a partner for an embedded or edge project, or for customers for your development company? Write to us.</p>
   <div class="cta-actions">
     <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">
-      Discuss Your Challenge
+      Talk to us
       <span class="arrow">→</span>
     </a>
   </div>
@@ -1129,6 +1125,7 @@
       </svg>
       <span class="logo-text" style="font-size:15px;">Synergy<span>-ED</span></span>
     </a>
+    <p>Synergy-ED is based in Israel.</p>
     <p>© 2026 Synergy-ED. All rights reserved.</p>
     <p><a href="mailto:bizdev@synergy-ed.com" style="color: var(--cobalt-glow); text-decoration: none;">bizdev@synergy-ed.com</a></p>
   </div>
@@ -1137,6 +1134,7 @@
     <a href="#about">About</a>
     <a href="#process">Process</a>
     <a href="#cases">Case Studies</a>
+    <a href="business-development.html">Business Development</a>
     <a href="contact.html">Contact</a>
   </div>
 </footer>
@@ -1180,6 +1178,20 @@
   }, { threshold: 0.15 });
 
   cards.forEach(el => fadeObserver.observe(el));
+</script>
+<script>
+  (function () {
+    var nav = document.querySelector('nav');
+    var btn = nav && nav.querySelector('.nav-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('.nav-links a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
 </script>
 </body>
 </html>

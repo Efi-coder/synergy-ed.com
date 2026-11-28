@@ -695,13 +695,27 @@
   .contact-panel { background: var(--onyx-surface); border: 1px solid var(--onyx-border); border-radius: 14px; padding: 40px; max-width: 720px; margin-top: 44px; }
   .contact-panel .big-mail { font-family: 'Exo 2', sans-serif; font-size: clamp(20px, 3vw, 28px); color: var(--cobalt-glow); text-decoration: none; }
   .contact-panel .big-mail:hover { color: var(--white); }
+
+  /* mobile menu */
+  .nav-toggle { display: none; background: none; border: 1px solid var(--onyx-border); border-radius: 6px; width: 42px; height: 38px; cursor: pointer; padding: 0; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .nav-toggle span { display: block; width: 18px; height: 2px; background: var(--silver); border-radius: 1px; }
+  @media (max-width: 768px) {
+    .nav-toggle { display: flex; }
+    nav.open .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; top: 72px; left: 0; right: 0; background: #0a0b0e; border-bottom: 1px solid var(--onyx-border); padding: 8px 5vw 20px; }
+    nav.open .nav-links li { border-bottom: 1px solid var(--onyx-border); }
+    nav.open .nav-links a { display: block; padding: 14px 0; font-size: 16px; }
+    nav.open .nav-links li:last-child { border-bottom: 0; padding-top: 16px; }
+    nav.open .nav-links a.nav-cta { display: inline-block; padding: 11px 22px; }
+    .hero-glow, .cta-glow { max-width: 100vw; }
+  }
+  html { overflow-x: hidden; }
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
   "serviceType": "Video pipeline and computer vision partner matchmaking",
-  "description": "Matchmaking with pre-vetted specialists in sensor bring-up, ISP tuning, V4L2 drivers, GStreamer pipelines and computer vision acceleration.",
+  "description": "Matchmaking with specialists in sensor bring-up, ISP tuning, V4L2 drivers, GStreamer pipelines and computer vision acceleration.",
   "provider": {
     "@type": "Organization",
     "name": "Synergy-ED",
@@ -767,13 +781,15 @@
     </svg>
     <span class="logo-text">Synergy<span>-ED</span></span>
   </a>
-  <ul class="nav-links">
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="site-menu">
     <li><a href="index.html#services">Services</a></li>
     <li><a href="index.html#about">About</a></li>
     <li><a href="index.html#process">Process</a></li>
     <li><a href="index.html#cases">Case Studies</a></li>
+    <li><a href="business-development.html">Business Development</a></li>
     <li><a href="contact.html">Contact</a></li>
-    <li><a href="mailto:bizdev@synergy-ed.com" class="nav-cta">Discuss Your Architecture</a></li>
+    <li><a href="mailto:bizdev@synergy-ed.com" class="nav-cta">Talk to us</a></li>
   </ul>
 </nav>
 
@@ -801,19 +817,13 @@
   <p class="section-intro">Most delays happen at the seams between specialties. The sensor works but ISP tuning drags for months, or the pipeline runs on the evaluation kit and not on the custom board. Meanwhile the vision model waits for frames that arrive too late for real time. These are specialist problems, and generalist teams burn schedule on them. The partners in our network do this work every week, on your silicon.</p>
 </section>
 
-<section id="case">
-  <span class="section-label">A Recent Match</span>
-  <h2>Defect detection on a factory line</h2>
-  <p class="section-intro">An industrial automation OEM needed real-time defect detection firmware for an NXP-based edge platform, with no embedded ML expertise in house. We matched them with a specialized firmware services team with proven NXP NPU acceleration experience. The system was deployed across five production sites, with integration support continuing after rollout. More on our <a href="index.html#cases" style="color: var(--cobalt-glow);">case studies</a>.</p>
-</section>
-
 <section id="cta">
   <div class="cta-glow"></div>
   <span class="section-label" style="display:block; text-align:center;">Ready to Accelerate?</span>
   <h2>Tell Us Your Technical Bottleneck</h2>
-  <p>We will define what the right partner looks like and make a warm introduction from our pre-vetted network. No cost and no commitment for your team.</p>
+  <p>We will define what the right partner looks like and make a warm introduction from our network. No cost and no commitment for your team.</p>
   <div class="cta-actions">
-    <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">Discuss Your Challenge <span class="arrow">&rarr;</span></a>
+    <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">Talk to us <span class="arrow">&rarr;</span></a>
   </div>
 </section>
 
@@ -831,6 +841,7 @@
       </svg>
       <span class="logo-text" style="font-size:15px;">Synergy<span>-ED</span></span>
     </a>
+    <p>Synergy-ED is based in Israel.</p>
     <p>© 2026 Synergy-ED. All rights reserved.</p>
     <p><a href="mailto:bizdev@synergy-ed.com" style="color: var(--cobalt-glow); text-decoration: none;">bizdev@synergy-ed.com</a></p>
   </div>
@@ -860,6 +871,20 @@
     });
   }, { threshold: 0.1 });
   cards.forEach(el => fadeObserver.observe(el));
+</script>
+<script>
+  (function () {
+    var nav = document.querySelector('nav');
+    var btn = nav && nav.querySelector('.nav-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('.nav-links a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
 </script>
 </body>
 </html>
