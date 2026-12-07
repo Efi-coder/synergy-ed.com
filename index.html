@@ -710,6 +710,15 @@
     section { padding: 56px 5vw; }
     .services-grid { grid-template-columns: 1fr; }
   }
+
+  /* providers: separate block for development companies */
+  #for-providers { background: var(--onyx-mid); border-top: 1px solid var(--onyx-border); border-bottom: 1px solid var(--onyx-border); }
+  .providers-box { display: flex; align-items: center; justify-content: space-between; gap: 48px; max-width: 1100px; margin: 0 auto; }
+  .providers-box h2 { font-size: clamp(24px, 3vw, 34px); margin-bottom: 14px; }
+  .providers-box p { color: var(--silver); max-width: 620px; }
+  .providers-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; flex-shrink: 0; }
+  .providers-mail { color: var(--silver-bright); font-size: 14px; text-decoration: underline; }
+  @media (max-width: 768px) { .providers-box { flex-direction: column; align-items: flex-start; gap: 28px; } }
 </style>
 <script type="application/ld+json">
 {
@@ -790,16 +799,16 @@
     </div>
 
     <h1>
-      Business development for the <span class="accent">Embedded</span> and <span class="silver-word">Edge</span> sector
+      Find the right <span class="accent">Embedded</span> and <span class="silver-word">Edge</span> partner for your product
     </h1>
 
     <p class="hero-sub">
-      We introduce OEMs and tech companies to pre-vetted software houses, ODMs and SOM vendors, and help development companies find customers. Based in Israel. No cost to the client.
+      Tell us what you are building. We introduce you to a pre-vetted software house, ODM or SOM vendor that fits. Based in Israel. No cost to you.
     </p>
 
     <div class="hero-actions">
-      <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">
-        Talk to us
+      <a href="mailto:bizdev@synergy-ed.com?subject=Consultation%20request" class="btn-primary">
+        Find a partner
         <span class="arrow">→</span>
       </a>
     </div>
@@ -892,28 +901,10 @@
   </div>
 </section>
 
-<!-- ── TWO WAYS WE HELP ── -->
-<section id="for-companies">
-  <span class="section-label">How we can help</span>
-  <h2>Two ways to work with us</h2>
-  <div class="help-split">
-    <div class="help-panel">
-      <h3>You are looking for a partner</h3>
-      <p>Tell us what you are building. We will suggest a software house, ODM or SOM vendor that fits, and introduce you.</p>
-      <a class="btn-primary" href="mailto:bizdev@synergy-ed.com?subject=Consultation%20request">Find a partner <span class="arrow">&rarr;</span></a>
-    </div>
-    <div class="help-panel">
-      <h3>You are a development company looking for customers</h3>
-      <p>We act as your business development team: we find customers, make the introductions and help you follow them through.</p>
-      <a class="btn-primary" href="business-development.html">Find customers <span class="arrow">&rarr;</span></a>
-    </div>
-  </div>
-</section>
-
 <!-- ── SERVICES ── -->
 <section id="services">
   <div class="services-header">
-    <span class="section-label">For Companies Looking for a Partner</span>
+    <span class="section-label">For companies looking for a partner</span>
     <h2>Where we can help you find the right partner</h2>
     <p class="section-intro">Four areas, one network of partners.</p>
   </div>
@@ -1116,15 +1107,30 @@
   </div>
 </section>
 
+<!-- ── FOR PROVIDERS ── -->
+<section id="for-providers">
+  <div class="providers-box">
+    <div>
+      <span class="section-label">For development companies</span>
+      <h2>Want to offer your services?</h2>
+      <p>If you are a software house, ODM or SOM vendor, we can act as your business development team: we look for customers, make the introductions and help you follow them through.</p>
+    </div>
+    <div class="providers-actions">
+      <a class="btn-secondary" href="business-development.html">How it works <span class="arrow">&rarr;</span></a>
+      <a class="providers-mail" href="mailto:bizdev@synergy-ed.com?subject=Development%20company">Write to us</a>
+    </div>
+  </div>
+</section>
+
 <!-- ── CTA ── -->
 <section id="cta">
   <div class="cta-glow"></div>
   <span class="section-label" style="display:block; text-align:center;">Get in touch</span>
-  <h2>Tell us what you are working on</h2>
+  <h2>Tell us what you are building</h2>
   <p>One email is enough to start.</p>
   <div class="cta-actions">
-    <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">
-      Talk to us
+    <a href="mailto:bizdev@synergy-ed.com?subject=Consultation%20request" class="btn-primary">
+      Find a partner
       <span class="arrow">→</span>
     </a>
   </div>
