@@ -376,6 +376,13 @@
     margin-top: 36px;
   }
 
+  .chips-strip {
+    padding: 0 6vw 70px;
+    margin-top: -30px;
+  }
+  .chips-strip .section-label { display: block; margin-bottom: 20px; }
+  .chips-strip .about-chips { margin-top: 0; }
+
   .chip {
     padding: 7px 16px;
     border-radius: 100px;
@@ -703,6 +710,79 @@
     section { padding: 56px 5vw; }
     .services-grid { grid-template-columns: 1fr; }
   }
+
+  /* providers: separate block for development companies */
+  #for-providers { background: var(--onyx-mid); border-top: 1px solid var(--onyx-border); border-bottom: 1px solid var(--onyx-border); }
+  .providers-box { display: flex; align-items: center; justify-content: space-between; gap: 48px; max-width: 1100px; margin: 0 auto; }
+  .providers-box h2 { font-size: clamp(24px, 3vw, 34px); margin-bottom: 14px; }
+  .providers-box p { color: var(--silver); max-width: 620px; }
+  .providers-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; flex-shrink: 0; }
+  .providers-mail { color: var(--silver-bright); font-size: 14px; text-decoration: underline; }
+  @media (max-width: 768px) { .providers-box { flex-direction: column; align-items: flex-start; gap: 28px; } }
+
+  /* ── LIGHT THEME VARIANT (preview) ── */
+  :root {
+    --onyx: #f5f7fa;
+    --onyx-mid: #edf1f6;
+    --onyx-surface: #ffffff;
+    --onyx-border: #d9e1ec;
+    --cobalt: #1d6bff;
+    --cobalt-glow: #2565d8;
+    --silver: #47566b;
+    --silver-bright: #16202e;
+    --silver-dim: #94a2b6;
+    --white: #0f1620;
+    --text-muted: #647388;
+  }
+
+  nav { background: rgba(255,255,255,0.86); }
+  nav.open .nav-links { background: #ffffff; }
+
+  .hero-grid-bg {
+    background-image:
+      linear-gradient(rgba(29,107,255,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(29,107,255,0.06) 1px, transparent 1px);
+  }
+
+  .hero-visual {
+    opacity: 1;
+    padding: 14px;
+    background: #eef1f5;
+    border: 1px solid #d9dfe7;
+    border-radius: 24px;
+  }
+  .hero-img {
+    display: block;
+    width: 480px; max-width: 42vw;
+    border-radius: 14px;
+    border: 1px solid rgba(15,22,32,0.10);
+  }
+  .hero-content { max-width: 640px; }
+  #hero h1 { font-size: clamp(30px, 3.4vw, 50px); }
+
+  .tag-vision { background: rgba(13,130,150,0.08); color: #0d8296; border: 1px solid rgba(13,130,150,0.25); }
+  .tag-turnkey { background: rgba(30,138,82,0.08); color: #1e8a52; border: 1px solid rgba(30,138,82,0.25); }
+  .case-result-highlight { color: #1e8a52; }
+
+  .service-card, .exp-card, .case-card { box-shadow: 0 1px 2px rgba(15,22,32,0.04); }
+
+  .cases-grid.cases-split { grid-template-columns: 1fr 1.2fr; align-items: stretch; }
+  .case-media img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    border-radius: 16px; border: 1px solid var(--onyx-border);
+    box-shadow: 0 16px 44px rgba(15,22,32,0.10);
+  }
+
+  @media (max-width: 900px) {
+    #hero { flex-direction: column; align-items: flex-start; min-height: 0; }
+    .hero-visual { display: block; position: static; transform: none; margin-top: 36px; width: 100%; padding: 10px; border-radius: 20px; }
+    .hero-img { width: 100%; max-width: 100%; }
+    #hero { padding-top: 100px; }
+    #hero h1 { font-size: clamp(26px, 7.4vw, 40px); margin-bottom: 20px; }
+    .hero-eyebrow { margin-bottom: 20px; font-size: 10px; letter-spacing: 0.08em; padding: 6px 12px; }
+    .cases-grid.cases-split { grid-template-columns: 1fr; }
+    .case-media img { height: auto; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -783,125 +863,57 @@
     </div>
 
     <h1>
-      Business development for the <span class="accent">Embedded</span> and <span class="silver-word">Edge</span> sector
+      Find the right <span class="accent">Embedded</span> and <span class="silver-word">Edge</span> partner for your product
     </h1>
 
     <p class="hero-sub">
-      We are a business development and consulting company working with the Israeli embedded sector. We introduce OEMs and tech companies to the software houses, ODMs and SOM vendors they need, and we help development companies find customers.
+      Tell us what you are building. We introduce you to a pre-vetted software house, ODM or SOM vendor that fits. Based in Israel. No cost to you.
     </p>
 
     <div class="hero-actions">
-      <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">
-        Talk to us
+      <a href="mailto:bizdev@synergy-ed.com?subject=Consultation%20request" class="btn-primary">
+        Find a partner
         <span class="arrow">→</span>
       </a>
-      <a href="business-development.html" class="btn-secondary">
-        Business development
-      </a>
     </div>
 
-    <div class="hero-stats">
-      <div>
-        <span class="stat-num">Partners</span>
-        <span class="stat-label">Software houses, ODMs, SOM vendors</span>
-      </div>
-      <div>
-        <span class="stat-num">Customers</span>
-        <span class="stat-label">For development companies</span>
-      </div>
-      <div>
-        <span class="stat-num">Israel</span>
-        <span class="stat-label">Embedded and edge focus</span>
-      </div>
-    </div>
   </div>
-  <!-- Decorative PCB SVG -->
   <div class="hero-visual">
-    <svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <!-- Board outline -->
-      <rect x="30" y="30" width="360" height="360" rx="12" fill="#0d1117" stroke="#1f2530" stroke-width="1.5"/>
-      <!-- Trace grid lines -->
-      <line x1="30" y1="80" x2="390" y2="80" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="130" x2="390" y2="130" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="180" x2="390" y2="180" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="230" x2="390" y2="230" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="280" x2="390" y2="280" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="330" x2="390" y2="330" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="80" y1="30" x2="80" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="130" y1="30" x2="130" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="180" y1="30" x2="180" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="230" y1="30" x2="230" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="280" y1="30" x2="280" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="330" y1="30" x2="330" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <!-- Main SoC chip -->
-      <rect x="140" y="140" width="140" height="140" rx="8" fill="#101624" stroke="#1d4a8a" stroke-width="1.5"/>
-      <rect x="155" y="155" width="110" height="110" rx="5" fill="none" stroke="#1d3a7a" stroke-width="0.8"/>
-      <text x="210" y="205" fill="#2a5caa" font-size="9" text-anchor="middle" font-family="monospace" letter-spacing="2">SoC</text>
-      <text x="210" y="218" fill="#1d3a7a" font-size="7" text-anchor="middle" font-family="monospace">NPU + CPU</text>
-      <!-- Cobalt traces with glow -->
-      <path d="M210 140 L210 80 L300 80" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.7"/>
-      <path d="M280 210 L330 210 L330 130 L390 130" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.5"/>
-      <path d="M210 280 L210 330 L130 330" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.6"/>
-      <path d="M140 210 L80 210 L80 280 L30 280" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.4"/>
-      <path d="M170 140 L170 80 L100 80 L100 30" stroke="#3d83ff" stroke-width="1" fill="none" opacity="0.4"/>
-      <path d="M250 140 L250 80" stroke="#3d83ff" stroke-width="1" fill="none" opacity="0.3"/>
-      <!-- Via pads -->
-      <circle cx="300" cy="80" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="330" cy="210" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="210" cy="330" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="80" cy="210" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="170" cy="80" r="4" fill="#0d1117" stroke="#3d83ff" stroke-width="1"/>
-      <!-- Small component blocks -->
-      <rect x="310" y="60" width="40" height="22" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <rect x="340" y="195" width="22" height="40" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <rect x="100" y="310" width="50" height="22" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <rect x="58" y="195" width="22" height="40" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <!-- Camera connector block -->
-      <rect x="60" y="60" width="60" height="36" rx="4" fill="#0a1525" stroke="#1d4060" stroke-width="1"/>
-      <text x="90" y="81" fill="#4dd0e1" font-size="7" text-anchor="middle" font-family="monospace" opacity="0.8">MIPI CSI</text>
-      <!-- AI NPU block -->
-      <rect x="300" y="300" width="58" height="58" rx="5" fill="#0a1425" stroke="#1d4a8a" stroke-width="1"/>
-      <text x="329" y="328" fill="#3d83ff" font-size="7" text-anchor="middle" font-family="monospace" opacity="0.9">NPU</text>
-      <text x="329" y="341" fill="#1d3a7a" font-size="6" text-anchor="middle" font-family="monospace">AI ACCEL</text>
-      <!-- Connector pads along edge -->
-      <rect x="30" y="100" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <rect x="30" y="115" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <rect x="30" y="130" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.3"/>
-      <rect x="382" y="100" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <rect x="382" y="115" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <!-- Corner mounting holes -->
-      <circle cx="50" cy="50" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-      <circle cx="370" cy="50" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-      <circle cx="50" cy="370" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-      <circle cx="370" cy="370" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-    </svg>
+    <img src="img/hero-board.jpg" alt="Embedded computing board" class="hero-img">
   </div>
+
 </section>
 
-<!-- ── TWO WAYS WE HELP ── -->
-<section id="for-companies">
-  <span class="section-label">How we can help</span>
-  <h2>Two ways to work with us</h2>
-  <div class="help-split">
-    <div class="help-panel">
-      <h3>You are looking for a partner</h3>
-      <p>You have an embedded or edge project and need a software house, ODM or SOM vendor. Tell us what you are building and we will suggest one that fits and introduce you.</p>
-      <a class="btn-primary" href="mailto:bizdev@synergy-ed.com?subject=Consultation%20request">Find a partner <span class="arrow">&rarr;</span></a>
-    </div>
-    <div class="help-panel">
-      <h3>You are a development company looking for customers</h3>
-      <p>You run a software, camera and ISP, BSP or turnkey development company. We can be your business development team: we look for customers, make the introductions and help you follow them through.</p>
-      <a class="btn-primary" href="business-development.html">Find customers <span class="arrow">&rarr;</span></a>
-    </div>
+<!-- ── PLATFORMS ── -->
+<section id="platforms" class="chips-strip">
+  <span class="section-label">Platforms and technologies we cover</span>
+  <div class="about-chips">
+    <span class="chip">Qualcomm</span>
+    <span class="chip">NVIDIA Jetson</span>
+    <span class="chip">Intel</span>
+    <span class="chip">NXP</span>
+    <span class="chip">Rockchip</span>
+    <span class="chip">MediaTek</span>
+    <span class="chip">Amlogic</span>
+    <span class="chip">TI</span>
+    <span class="chip">ARM Cortex</span>
+    <span class="chip">RISC-V</span>
+    <span class="chip">Linux BSP</span>
+    <span class="chip">Yocto</span>
+    <span class="chip">Android AOSP</span>
+    <span class="chip">Windows IoT</span>
+    <span class="chip">Ubuntu Core</span>
+    <span class="chip">FreeRTOS</span>
+    <span class="chip">Zephyr</span>
   </div>
 </section>
 
 <!-- ── SERVICES ── -->
 <section id="services">
   <div class="services-header">
-    <span class="section-label">For Companies Looking for a Partner</span>
+    <span class="section-label">For companies looking for a partner</span>
     <h2>Where we can help you find the right partner</h2>
-    <p class="section-intro">Tell us what you are building. We will suggest a software house, ODM or SOM vendor that fits, and introduce you.</p>
+    <p class="section-intro">Four areas, one network of partners.</p>
   </div>
 
   <div class="services-grid">
@@ -917,7 +929,7 @@
         </svg>
       </div>
       <h3>AI & Machine Learning</h3>
-      <p>Deploying complex neural networks to the edge. We connect you with software houses that specialize in model optimization, transitioning architectures across silicon providers, and maximizing NPU performance.</p>
+      <p>Model optimization and NPU performance on the edge, with software houses that know the silicon.</p>
       <span class="service-tag tag-ai">Edge AI · NPU · TinyML</span>
       <a class="card-link" href="ai-ml-edge.html">Learn more &rarr;</a>
     </div>
@@ -934,7 +946,7 @@
         </svg>
       </div>
       <h3>Video Pipeline & Vision</h3>
-      <p>From sensor bring-up and ISP tuning to driver development and computer vision acceleration. We match you with specialists in MIPI CSI, V4L2, GStreamer pipelines, and platform-specific media frameworks.</p>
+      <p>Sensor bring-up, ISP tuning, drivers and vision acceleration: MIPI CSI, V4L2, GStreamer.</p>
       <span class="service-tag tag-vision">ISP · V4L2 · GStreamer · CV</span>
       <a class="card-link" href="video-pipeline-vision.html">Learn more &rarr;</a>
     </div>
@@ -952,7 +964,7 @@
         </svg>
       </div>
       <h3>BSP & Firmware</h3>
-      <p>Connecting you to experienced teams for custom Board Support Packages, low-level driver development, and deep OS-level optimization across Linux, Android AOSP, and Windows IoT environments.</p>
+      <p>Custom BSPs, low-level drivers and OS optimization across Linux, Android AOSP and Windows IoT.</p>
       <span class="service-tag tag-bsp">Linux · Android · Windows IoT · RTOS</span>
       <a class="card-link" href="bsp-firmware.html">Learn more &rarr;</a>
     </div>
@@ -967,7 +979,7 @@
         </svg>
       </div>
       <h3>Full Turnkey Solutions</h3>
-      <p>End-to-end hardware realization. We introduce you to ODMs and System-on-Module (SOM) vendors capable of taking your project from concept to mass production.</p>
+      <p>ODMs and System-on-Module vendors that take a project from concept to mass production.</p>
       <span class="service-tag tag-turnkey">ODM · SOM · NRE to MP</span>
       <a class="card-link" href="turnkey-odm-som.html">Learn more &rarr;</a>
     </div>
@@ -980,28 +992,8 @@
   <div class="about-body">
     <span class="section-label">About Us</span>
     <h2>Who we are</h2>
-    <p>Synergy-ED is a business development and consulting company based in Israel. We work with the embedded and edge computing sector in Israel.</p>
-    <p>For companies that need a partner, we listen to the project, then introduce them to a software house, ODM or SOM vendor that fits the silicon and the schedule. For development companies, we work as an outside business development team.</p>
-    <p>We do business development and consulting. We do not do the engineering ourselves. The platforms and technologies we talk about most are below.</p>
-    <div class="about-chips">
-      <span class="chip">Qualcomm</span>
-      <span class="chip">NVIDIA Jetson</span>
-      <span class="chip">Intel</span>
-      <span class="chip">NXP</span>
-      <span class="chip">Rockchip</span>
-      <span class="chip">MediaTek</span>
-      <span class="chip">Amlogic</span>
-      <span class="chip">TI</span>
-      <span class="chip">ARM Cortex</span>
-      <span class="chip">RISC-V</span>
-      <span class="chip">Linux BSP</span>
-      <span class="chip">Yocto</span>
-      <span class="chip">Android AOSP</span>
-      <span class="chip">Windows IoT</span>
-      <span class="chip">Ubuntu Core</span>
-      <span class="chip">FreeRTOS</span>
-      <span class="chip">Zephyr</span>
-    </div>
+    <p>Synergy-ED is a business development and consulting company based in Israel, focused on the embedded and edge computing sector.</p>
+    <p>We do business development and consulting. We do not do the engineering ourselves.</p>
   </div>
 
   <div class="about-visual">
@@ -1015,7 +1007,7 @@
         </div>
         <div>
           <h4>Vendor-Neutral Matchmaking</h4>
-          <p>We have no commercial bias toward any silicon vendor or ODM, our only incentive is the right fit for your specific architecture.</p>
+          <p>No bias toward any silicon vendor or ODM. The only goal is the right fit for your architecture.</p>
         </div>
       </div>
       <div class="exp-card">
@@ -1029,7 +1021,7 @@
         </div>
         <div>
           <h4>A Network, Not a Catalog</h4>
-          <p>We introduce partners we think fit the project, and we are open about what we know and what we do not.</p>
+          <p>We introduce partners we know fit the project, and we say openly what we know and what we do not.</p>
         </div>
       </div>
       <div class="exp-card">
@@ -1040,7 +1032,7 @@
         </div>
         <div>
           <h4>Embedded and Edge Focus</h4>
-          <p>Edge AI, vision, BSP and turnkey hardware are the areas we spend our time on.</p>
+          <p>Edge AI, vision, BSP and turnkey hardware are what we spend our time on.</p>
         </div>
       </div>
       <div class="exp-card">
@@ -1053,7 +1045,7 @@
         </div>
         <div>
           <h4>No Cost to the Client</h4>
-          <p>Companies that come to us for a partner pay nothing. We work out the commercial side with our partners.</p>
+          <p>Finding a partner through us costs you nothing. We settle the commercial side with our partners.</p>
         </div>
       </div>
     </div>
@@ -1071,17 +1063,17 @@
     <div class="process-step">
       <div class="step-num">01</div>
       <h3>Understand the problem</h3>
-      <p>We start with a conversation about your project: an NPU integration, a BSP bring-up, a camera pipeline, or finding customers. Then we agree what the right partner looks like.</p>
+      <p>A short conversation about your project and what the right partner looks like.</p>
     </div>
     <div class="process-step">
       <div class="step-num active">02</div>
       <h3>Pick the right partner</h3>
-      <p>We use our network to find a service provider, software house or ODM that fits the silicon and the project type.</p>
+      <p>We find the software house, ODM or SOM vendor that fits your silicon and your schedule.</p>
     </div>
     <div class="process-step">
       <div class="step-num">03</div>
       <h3>Make the introduction</h3>
-      <p>We introduce you directly and stay in touch through the first steps, so nothing gets lost on the way.</p>
+      <p>We introduce you directly and stay close through the first steps.</p>
     </div>
   </div>
 </section>
@@ -1095,7 +1087,10 @@
     </div>
   </div>
 
-  <div class="cases-grid" style="grid-template-columns: minmax(0, 720px);">
+  <div class="cases-grid cases-split">
+    <div class="case-media">
+      <img src="img/edge-module.jpg" alt="Edge communication module, illustrative image">
+    </div>
     <div class="case-card">
       <span class="case-badge">Communications · Drones · NXP Layerscape</span>
       <h3>Communication solution for drones</h3>
@@ -1122,15 +1117,30 @@
   </div>
 </section>
 
+<!-- ── FOR PROVIDERS ── -->
+<section id="for-providers">
+  <div class="providers-box">
+    <div>
+      <span class="section-label">For development companies</span>
+      <h2>Want to offer your services?</h2>
+      <p>If you are a software house, ODM or SOM vendor, we can act as your business development team: we look for customers, make the introductions and help you follow them through.</p>
+    </div>
+    <div class="providers-actions">
+      <a class="btn-secondary" href="business-development.html">How it works <span class="arrow">&rarr;</span></a>
+      <a class="providers-mail" href="mailto:bizdev@synergy-ed.com?subject=Development%20company">Write to us</a>
+    </div>
+  </div>
+</section>
+
 <!-- ── CTA ── -->
 <section id="cta">
   <div class="cta-glow"></div>
   <span class="section-label" style="display:block; text-align:center;">Get in touch</span>
-  <h2>Tell us what you are working on</h2>
-  <p>Looking for a partner for an embedded or edge project, or for customers for your development company? Write to us.</p>
+  <h2>Tell us what you are building</h2>
+  <p>One email is enough to start.</p>
   <div class="cta-actions">
-    <a href="mailto:bizdev@synergy-ed.com" class="btn-primary">
-      Talk to us
+    <a href="mailto:bizdev@synergy-ed.com?subject=Consultation%20request" class="btn-primary">
+      Find a partner
       <span class="arrow">→</span>
     </a>
   </div>
@@ -1175,7 +1185,7 @@
         navLinks.forEach(link => {
           link.style.color = '';
           if (link.getAttribute('href') === '#' + entry.target.id) {
-            link.style.color = '#f0f4ff';
+            link.style.color = '#0f1620';
           }
         });
       }
