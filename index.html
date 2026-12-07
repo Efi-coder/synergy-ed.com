@@ -719,6 +719,60 @@
   .providers-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; flex-shrink: 0; }
   .providers-mail { color: var(--silver-bright); font-size: 14px; text-decoration: underline; }
   @media (max-width: 768px) { .providers-box { flex-direction: column; align-items: flex-start; gap: 28px; } }
+
+  /* ── LIGHT THEME VARIANT (preview) ── */
+  :root {
+    --onyx: #f5f7fa;
+    --onyx-mid: #edf1f6;
+    --onyx-surface: #ffffff;
+    --onyx-border: #d9e1ec;
+    --cobalt: #1d6bff;
+    --cobalt-glow: #2565d8;
+    --silver: #47566b;
+    --silver-bright: #16202e;
+    --silver-dim: #94a2b6;
+    --white: #0f1620;
+    --text-muted: #647388;
+  }
+
+  nav { background: rgba(255,255,255,0.86); }
+  nav.open .nav-links { background: #ffffff; }
+
+  .hero-grid-bg {
+    background-image:
+      linear-gradient(rgba(29,107,255,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(29,107,255,0.06) 1px, transparent 1px);
+  }
+
+  .hero-visual { opacity: 1; }
+  .hero-img {
+    display: block;
+    width: 480px; max-width: 42vw;
+    border-radius: 18px;
+    border: 1px solid var(--onyx-border);
+    box-shadow: 0 24px 60px rgba(15,22,32,0.14);
+  }
+
+  .tag-vision { background: rgba(13,130,150,0.08); color: #0d8296; border: 1px solid rgba(13,130,150,0.25); }
+  .tag-turnkey { background: rgba(30,138,82,0.08); color: #1e8a52; border: 1px solid rgba(30,138,82,0.25); }
+  .case-result-highlight { color: #1e8a52; }
+
+  .service-card, .exp-card, .case-card { box-shadow: 0 1px 2px rgba(15,22,32,0.04); }
+
+  .cases-grid.cases-split { grid-template-columns: 1fr 1.2fr; align-items: stretch; }
+  .case-media img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    border-radius: 16px; border: 1px solid var(--onyx-border);
+    box-shadow: 0 16px 44px rgba(15,22,32,0.10);
+  }
+
+  @media (max-width: 900px) {
+    #hero { flex-direction: column; align-items: flex-start; min-height: 0; }
+    .hero-visual { display: block; position: static; transform: none; margin-top: 48px; }
+    .hero-img { width: 100%; max-width: 100%; }
+    .cases-grid.cases-split { grid-template-columns: 1fr; }
+    .case-media img { height: auto; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -814,67 +868,10 @@
     </div>
 
   </div>
-  <!-- Decorative PCB SVG -->
   <div class="hero-visual">
-    <svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <!-- Board outline -->
-      <rect x="30" y="30" width="360" height="360" rx="12" fill="#0d1117" stroke="#1f2530" stroke-width="1.5"/>
-      <!-- Trace grid lines -->
-      <line x1="30" y1="80" x2="390" y2="80" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="130" x2="390" y2="130" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="180" x2="390" y2="180" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="230" x2="390" y2="230" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="280" x2="390" y2="280" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="30" y1="330" x2="390" y2="330" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="80" y1="30" x2="80" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="130" y1="30" x2="130" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="180" y1="30" x2="180" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="230" y1="30" x2="230" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="280" y1="30" x2="280" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <line x1="330" y1="30" x2="330" y2="390" stroke="#1a2535" stroke-width="0.8"/>
-      <!-- Main SoC chip -->
-      <rect x="140" y="140" width="140" height="140" rx="8" fill="#101624" stroke="#1d4a8a" stroke-width="1.5"/>
-      <rect x="155" y="155" width="110" height="110" rx="5" fill="none" stroke="#1d3a7a" stroke-width="0.8"/>
-      <text x="210" y="205" fill="#2a5caa" font-size="9" text-anchor="middle" font-family="monospace" letter-spacing="2">SoC</text>
-      <text x="210" y="218" fill="#1d3a7a" font-size="7" text-anchor="middle" font-family="monospace">NPU + CPU</text>
-      <!-- Cobalt traces with glow -->
-      <path d="M210 140 L210 80 L300 80" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.7"/>
-      <path d="M280 210 L330 210 L330 130 L390 130" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.5"/>
-      <path d="M210 280 L210 330 L130 330" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.6"/>
-      <path d="M140 210 L80 210 L80 280 L30 280" stroke="#1d6bff" stroke-width="1.5" fill="none" opacity="0.4"/>
-      <path d="M170 140 L170 80 L100 80 L100 30" stroke="#3d83ff" stroke-width="1" fill="none" opacity="0.4"/>
-      <path d="M250 140 L250 80" stroke="#3d83ff" stroke-width="1" fill="none" opacity="0.3"/>
-      <!-- Via pads -->
-      <circle cx="300" cy="80" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="330" cy="210" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="210" cy="330" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="80" cy="210" r="5" fill="#0d1117" stroke="#1d6bff" stroke-width="1.2"/>
-      <circle cx="170" cy="80" r="4" fill="#0d1117" stroke="#3d83ff" stroke-width="1"/>
-      <!-- Small component blocks -->
-      <rect x="310" y="60" width="40" height="22" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <rect x="340" y="195" width="22" height="40" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <rect x="100" y="310" width="50" height="22" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <rect x="58" y="195" width="22" height="40" rx="3" fill="#101624" stroke="#1a2a4a" stroke-width="1"/>
-      <!-- Camera connector block -->
-      <rect x="60" y="60" width="60" height="36" rx="4" fill="#0a1525" stroke="#1d4060" stroke-width="1"/>
-      <text x="90" y="81" fill="#4dd0e1" font-size="7" text-anchor="middle" font-family="monospace" opacity="0.8">MIPI CSI</text>
-      <!-- AI NPU block -->
-      <rect x="300" y="300" width="58" height="58" rx="5" fill="#0a1425" stroke="#1d4a8a" stroke-width="1"/>
-      <text x="329" y="328" fill="#3d83ff" font-size="7" text-anchor="middle" font-family="monospace" opacity="0.9">NPU</text>
-      <text x="329" y="341" fill="#1d3a7a" font-size="6" text-anchor="middle" font-family="monospace">AI ACCEL</text>
-      <!-- Connector pads along edge -->
-      <rect x="30" y="100" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <rect x="30" y="115" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <rect x="30" y="130" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.3"/>
-      <rect x="382" y="100" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <rect x="382" y="115" width="8" height="5" rx="1" fill="#1d6bff" opacity="0.5"/>
-      <!-- Corner mounting holes -->
-      <circle cx="50" cy="50" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-      <circle cx="370" cy="50" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-      <circle cx="50" cy="370" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-      <circle cx="370" cy="370" r="6" fill="#0a0b0e" stroke="#1f2530" stroke-width="1"/>
-    </svg>
+    <img src="img/hero-board.jpg" alt="Embedded computing board" class="hero-img">
   </div>
+
 </section>
 
 <!-- ── PLATFORMS ── -->
@@ -1080,7 +1077,10 @@
     </div>
   </div>
 
-  <div class="cases-grid" style="grid-template-columns: minmax(0, 720px);">
+  <div class="cases-grid cases-split">
+    <div class="case-media">
+      <img src="img/edge-module.jpg" alt="Edge communication module, illustrative image">
+    </div>
     <div class="case-card">
       <span class="case-badge">Communications · Drones · NXP Layerscape</span>
       <h3>Communication solution for drones</h3>
@@ -1175,7 +1175,7 @@
         navLinks.forEach(link => {
           link.style.color = '';
           if (link.getAttribute('href') === '#' + entry.target.id) {
-            link.style.color = '#f0f4ff';
+            link.style.color = '#0f1620';
           }
         });
       }
